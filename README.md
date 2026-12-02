@@ -33,12 +33,18 @@ This project performs Exploratory Data Analysis (EDA) on the Iris flower dataset
 9. Summarize findings.
 
 ## Visualizations
-- Species distribution chart
-- Pie chart
-- Bar chart
-- Scatter plots
-- Correlation heatmap
-- Box plots
+
+### 1. Species Distribution
+![Species Distribution](species_distribution.png)
+
+### 2. Petal Scatter Plot
+![Petal Scatter Plot](petal_scatter_plot.png)
+
+### 3. Correlation Heatmap
+![Correlation Heatmap](correlation_heatmap.png)
+
+### 4. Outlier Detection
+![Outlier Box Plot](outlier_boxplot.png)
 
 ## Key Findings
 - The dataset contains three Iris species.
